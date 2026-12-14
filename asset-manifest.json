@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "./static/css/main.59bffdde.css",
+    "main.js": "./static/js/main.fb5d5d30.js",
+    "static/media/asociado.jpg": "./static/media/asociado.0d52ff2c174c89a522fc.jpg",
+    "static/media/gente.jpg": "./static/media/gente.aa1e711edc1bc6d62940.jpg",
+    "static/media/figura.jpg": "./static/media/figura.d55db3b448aac37afdf4.jpg",
+    "static/media/Logo.jpg": "./static/media/Logo.087645462bb6bdfd8dd9.jpg",
+    "index.html": "./index.html",
+    "main.59bffdde.css.map": "./static/css/main.59bffdde.css.map",
+    "main.fb5d5d30.js.map": "./static/js/main.fb5d5d30.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.59bffdde.css",
+    "static/js/main.fb5d5d30.js"
+  ]
+}
